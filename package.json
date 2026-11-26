@@ -1,0 +1,1 @@
+{ "name": "seyanah", "version": "1.0.0", "description": "Car maintenance log: fuel and real consumption, services, license and insurance expiry.", "scripts": { "test": "node --test tests/core.test.js", "e2e": "node tests/e2e.js" }, "license": "MIT" }
