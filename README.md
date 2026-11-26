@@ -9,6 +9,15 @@
 <img src="docs/demo-service-ar.png" width="230" alt="Service schedule">
 </p>
 
+## Screenshots
+
+Captured from the live site (https://yousefkhames.github.io/seyanah/).
+
+<p>
+  <img src="docs/screenshots/live-desktop.png" alt="seyanah desktop view" width="640">
+  <img src="docs/screenshots/live-mobile.png" alt="seyanah mobile view" width="200">
+</p>
+
 ## Pitch
 
 Most people guess their car's consumption from the dashboard and forget when the insurance ends. Seyanah keeps one clean record per car: every fill-up, every service, every paper with an expiry date. It computes consumption the honest way (full tank to full tank), and warns you before something runs out or comes due.
