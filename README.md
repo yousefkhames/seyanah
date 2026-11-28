@@ -60,3 +60,10 @@ The click-through creates a car, logs fills (including a partial one), checks th
 ## License
 
 MIT
+
+
+## Demo / portfolio project
+
+Static GitHub Pages site. Data stays in your browser. Sample data is fictional and results are not professional, legal, medical or financial advice.
+
+By Yousef Khames · من تطوير يوسف خميس
